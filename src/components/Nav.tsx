@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Monster from "./Monster";
 import { useTheme } from "./useTheme";
 
 export default function Nav() {
@@ -14,10 +15,8 @@ export default function Nav() {
       className="fixed inset-x-0 top-0 z-50 mx-auto mt-3 w-[min(92%,72rem)]"
     >
       <nav className="glass flex items-center justify-between rounded-2xl px-4 py-2.5 shadow-lg shadow-black/5">
-        <a href="#top" className="flex items-center gap-2 font-semibold">
-          <span className="grid h-8 w-8 place-items-center rounded-xl bg-gradient-to-tr from-indigo-500 to-fuchsia-500 text-white shadow-md">
-            ◆
-          </span>
+        <a href="#top" className="flex items-center gap-1.5 font-semibold">
+          <Monster className="h-9 w-9" />
           <span className="tracking-tight">Prism</span>
         </a>
 

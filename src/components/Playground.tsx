@@ -36,7 +36,7 @@ function Slider({
         step={step}
         value={value}
         onChange={(e) => onChange(Number(e.target.value))}
-        className="h-2 w-full cursor-pointer appearance-none rounded-full bg-black/10 accent-indigo-500 dark:bg-white/15"
+        className="slider h-3 w-full cursor-pointer touch-none appearance-none rounded-full bg-black/10 dark:bg-white/15"
       />
     </label>
   );
@@ -69,8 +69,8 @@ export default function Playground() {
   };
 
   return (
-    <section id="playground" className="mx-auto w-[min(92%,72rem)] py-28">
-      <div className="mx-auto mb-14 max-w-2xl text-center">
+    <section id="playground" className="mx-auto w-[min(92%,72rem)] py-16 sm:py-28">
+      <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-14">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
           Remix it <span className="text-gradient">live</span>
         </h2>

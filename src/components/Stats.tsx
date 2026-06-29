@@ -43,7 +43,7 @@ const stats = [
 
 export default function Stats() {
   return (
-    <section id="stats" className="mx-auto w-[min(92%,72rem)] py-20">
+    <section id="stats" className="mx-auto w-[min(92%,72rem)] py-12 sm:py-20">
       <motion.div
         initial={{ opacity: 0, scale: 0.96 }}
         whileInView={{ opacity: 1, scale: 1 }}

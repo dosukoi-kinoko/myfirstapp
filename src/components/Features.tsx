@@ -43,8 +43,8 @@ const item = {
 
 export default function Features() {
   return (
-    <section id="features" className="mx-auto w-[min(92%,72rem)] py-28">
-      <div className="mx-auto mb-14 max-w-2xl text-center">
+    <section id="features" className="mx-auto w-[min(92%,72rem)] py-16 sm:py-28">
+      <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-14">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
           Small details, <span className="text-gradient">big delight</span>
         </h2>
